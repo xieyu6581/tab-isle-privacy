@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn how to use Tab Isle: search, quick links, folders, and settings. / Tab Isle 使用说明。">
+  <title>Tab Isle · User guide / 使用说明</title>
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="stylesheet" href="privacy.css">
+  <style>
+    header nav { display:flex; flex-wrap:wrap; gap:8px; margin:16px 0 24px; }
+    button { padding:8px 14px; border:1px solid #e3e3e3; border-radius:24px; background:#fff; color:#333; font:inherit; cursor:pointer; }
+    button[aria-pressed="true"] { background:#eceee9; border-color:#636363; }
+    button:focus-visible { outline:2px solid #315f8c; outline-offset:3px; }
+    [hidden] { display:none !important; }
+    li { margin-block:8px; }
+    kbd { font:inherit; padding:1px 4px; border:1px solid #e3e3e3; border-radius:4px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="brand">Tab Isle</p>
+    <nav aria-label="Language / 语言">
+      <button type="button" id="lang-en" lang="en" aria-pressed="true">English</button>
+      <button type="button" id="lang-zh" lang="zh-CN" aria-pressed="false">简体中文</button>
+    </nav>
+  </header>
+  <article id="guide-en" lang="en" aria-labelledby="title-en">
+    <h1 id="title-en">Welcome to Tab Isle</h1>
+    <p>Search, open favorite websites, and organize saved pages from your new tab page. Here is how to get started.</p>
+    <section><h2>Search or open a website</h2>
+      <p>Enter a search term or website URL in the search box, then press Enter. Choose Google, Bing, DuckDuckGo, or Baidu in Settings. This changes only the Tab Isle search box, not your browser address bar search provider.</p>
+      <p>Click the search box to see recent entries. Select “Clear history” to remove them. Tab Isle keeps up to 20 recent entries locally.</p>
+    </section>
+    <section><h2>Manage quick links</h2>
+      <p>WeChat Read (微信读书) is included as your first quick link. Use “Add link” to add more, up to eight. Hover over a quick link, then its upper-right corner to reveal the menu for editing or deleting it. Drag quick links to change their order.</p>
+      <p>You can also manage quick links in Settings. Deleting every quick link will not bring the default link back.</p>
+    </section>
+    <section><h2>Save pages in folders</h2><ol>
+      <li>Click the “Start” folder at the bottom to open its panel. It initially contains this guide.</li>
+      <li>Paste an HTTP or HTTPS URL into the panel and select “Save page”.</li>
+      <li>To save the page you are viewing, click the Tab Isle toolbar icon and choose a folder, or right-click the webpage and use “Save to Tab Isle”. Pin the extension to your toolbar if needed.</li>
+      <li>Click a saved page to open it in a new tab. “Open all” opens the folder’s pages in background tabs.</li>
+    </ol><p>The same URL cannot be saved twice in one folder. You can move saved pages between folders by dragging them. Dragging a tab from the browser’s tab strip is not supported.</p></section>
+    <section><h2>Organize your folders</h2>
+      <p>Use the plus folder to create a folder. Folder menus and Settings let you edit names or colors, or delete a folder. Drag folders to reorder them. Deleting a folder also deletes its saved pages from your browser bookmarks; a confirmation appears first.</p>
+      <p>Hover over a folder to reveal it, then click to open. Click an empty part of the page or the panel close button to dismiss it.</p>
+    </section>
+    <section><h2>Language and keyboard controls</h2>
+      <p>Chinese browser display languages use Simplified Chinese; English and other languages use English. After changing the browser display language, restart the browser if required and open a new tab. Your saved names and page titles stay unchanged.</p>
+      <p>Use Tab to move between controls and Enter or Space to activate buttons. Focus a quick link or folder and press <kbd>Alt</kbd> + <kbd>Left / Right Arrow</kbd> to reorder it. The interface respects your system’s reduced motion preference.</p>
+    </section>
+    <section><h2>Your data and help</h2>
+      <p>Pages and folders are stored in the Tab Isle directory in browser bookmarks. Quick links and preferences use browser extension storage and may sync when the relevant browser sync features are enabled. There is no Tab Isle account requirement, advertising, or behavioral analytics SDK.</p>
+      <p>You may edit or delete the initial link, folder, and this guide bookmark. Uninstalling the extension does not automatically delete browser bookmarks. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+      <p>Support: <a href="mailto:xieyu6581@126.com">xieyu6581@126.com</a> · Zoea</p>
+    </section>
+  </article>
+  <article id="guide-zh" lang="zh-CN" aria-labelledby="title-zh" hidden>
+    <h1 id="title-zh">欢迎使用 Tab Isle</h1>
+    <p>在新标签页中搜索、访问常用网站，并通过文件夹整理网页。你可以从下面几步开始。</p>
+    <section><h2>搜索或打开网站</h2>
+      <p>在搜索框中输入关键词或网址，按 Enter 即可搜索或打开网站。在设置中可以选择 Google、Bing、DuckDuckGo 或百度；这只影响 Tab Isle 内的搜索框，不会修改浏览器地址栏的默认搜索引擎。</p>
+      <p>点击搜索框可查看最近记录，点击“清空记录”即可删除。Tab Isle 在扩展本地保留最多 20 条最近输入。</p>
+    </section>
+    <section><h2>管理快速入口</h2>
+      <p>首次使用时会显示“微信读书”。点击“添加快速入口”可以添加更多网站，最多八个。先悬停快速入口，再悬停卡片右上角，可显示三点菜单，进行修改或删除；按住拖动可调整顺序。</p>
+      <p>你也可以在设置中统一管理快速入口。即使删除全部入口，插件也不会自动补回默认入口。</p>
+    </section>
+    <section><h2>将网页保存到文件夹</h2><ol>
+      <li>点击页面底部的“开始”文件夹，打开内容面板，其中预先保存了本使用说明。</li>
+      <li>在面板中粘贴 HTTP 或 HTTPS 网址，再点击“保存网页”。</li>
+      <li>浏览其他网页时，点击 Tab Isle 工具栏图标并选择文件夹，或在网页右键菜单中选择“保存到 Tab Isle”。如果看不到工具栏图标，可先在浏览器扩展菜单中固定它。</li>
+      <li>点击已保存网页会在新标签页打开；“全部打开”会在后台标签页中打开文件夹内的网页。</li>
+    </ol><p>同一文件夹不允许重复保存相同网址。已保存的网页可以拖动到其他文件夹中；暂不支持直接拖动浏览器顶部的网页标签进行保存。</p></section>
+    <section><h2>整理文件夹</h2>
+      <p>点击加号文件夹可新建文件夹。通过文件夹菜单或设置，可以修改名称、颜色或删除文件夹；按住拖动可改变排序。删除文件夹也会从浏览器书签中删除其中的网页，操作前会要求确认。</p>
+      <p>悬停可查看文件夹，点击后展开内容；点击页面空白处或内容面板的关闭按钮可收起。</p>
+    </section>
+    <section><h2>语言与键盘操作</h2>
+      <p>中文浏览器显示简体中文，英文及其他语言浏览器显示英文。修改浏览器显示语言后，请按浏览器要求重启并打开新标签页。已有文件夹名称、快速入口名称和网页标题不会随语言切换而改变。</p>
+      <p>使用 Tab 在控件间移动，用 Enter 或空格激活按钮。聚焦快速入口或文件夹后，按 <kbd>Alt</kbd> + <kbd>左 / 右方向键</kbd> 可调整排序。界面会遵循系统的减少动态效果设置。</p>
+    </section>
+    <section><h2>数据与帮助</h2>
+      <p>网页和文件夹保存在浏览器书签的 Tab Isle 目录中；快速入口和设置使用浏览器扩展存储，部分内容可能随已启用的浏览器同步功能同步。无需注册 Tab Isle 账号，当前没有广告或行为统计 SDK。</p>
+      <p>默认入口、文件夹和本说明书签都可以修改或删除。卸载扩展不会自动删除浏览器书签。详细信息请参阅<a href="privacy.html">隐私政策</a>。</p>
+      <p>支持邮箱：<a href="mailto:xieyu6581@126.com">xieyu6581@126.com</a> · Zoea</p>
+    </section>
+  </article>
+</main>
+<script>
+  function setGuideLanguage(chinese) {
+    document.documentElement.lang = chinese ? 'zh-CN' : 'en';
+    document.getElementById('guide-en').hidden = chinese;
+    document.getElementById('guide-zh').hidden = !chinese;
+    document.getElementById('lang-en').setAttribute('aria-pressed', String(!chinese));
+    document.getElementById('lang-zh').setAttribute('aria-pressed', String(chinese));
+    document.title = chinese ? '使用说明 · Tab Isle' : 'User guide · Tab Isle';
+  }
+  document.getElementById('lang-en').addEventListener('click', () => setGuideLanguage(false));
+  document.getElementById('lang-zh').addEventListener('click', () => setGuideLanguage(true));
+  setGuideLanguage(/^zh(?:-|_|$)/i.test(navigator.language));
+</script>
+</body>
+</html>
